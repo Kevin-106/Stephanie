@@ -4,9 +4,7 @@ const ctx = canvas.getContext("2d");
 canvas.width = innerWidth;
 canvas.height = innerHeight;
 
-/* ==========================
-   🌹 ROSAS
-========================== */
+
 
 const roses = [];
 
@@ -60,9 +58,7 @@ function drawStem(x,y){
     ctx.stroke();
 }
 
-/* ==========================
-   ❤️ CORAZONES FLOTANDO
-========================== */
+
 
 const hearts = [];
 
@@ -131,9 +127,7 @@ for(let i=0;i<40;i++){
     hearts.push(new Heart());
 }
 
-/* ==========================
-   ANIMACIÓN
-========================== */
+
 
 function animate(){
 
@@ -161,9 +155,7 @@ function animate(){
 
 animate();
 
-/* ==========================
-   RESPONSIVE
-========================== */
+
 
 window.addEventListener("resize",()=>{
 
