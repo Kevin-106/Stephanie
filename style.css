@@ -1,0 +1,21 @@
+body{
+    margin:0;
+    overflow:hidden;
+    background:black;
+}
+
+canvas{
+    display:block;
+}
+
+#mensaje{
+    position:absolute;
+    bottom:30px;
+    width:100%;
+    text-align:center;
+    color:#ff69b4;
+    font-family:Arial;
+    font-size:42px;
+    font-weight:bold;
+    text-shadow:0 0 15px #ff69b4;
+}
